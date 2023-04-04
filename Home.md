@@ -1,1 +1,1 @@
-Welcome to the shinytest wiki!
+Welcome to the shinytest wiki.
